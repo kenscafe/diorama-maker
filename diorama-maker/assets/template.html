@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>__TITLE__</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap');
+:root{color-scheme:light;--ink:#1d2a2c;--paper:#fffaf0;--accent:#f47a20}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0;overflow:hidden;background:#bfe0e6;color:var(--ink);font:500 15px/1.5 'Zen Kaku Gothic New','Hiragino Sans',sans-serif;-webkit-user-select:none;user-select:none}
+canvas{position:fixed;inset:0;width:100%;height:100%;touch-action:none;display:block}
+h1{font:400 clamp(24px,6vw,36px)/1.1 'Dela Gothic One','Hiragino Sans',sans-serif;margin:0}
+header{position:fixed;left:max(16px,env(safe-area-inset-left));top:calc(14px + env(safe-area-inset-top));pointer-events:none;max-width:70vw}
+header p{margin:4px 0 0;font-size:14px;font-weight:700}
+.night header{color:#fff}
+.inside h1{display:none}.inside header p{background:var(--paper);color:var(--ink);padding:4px 10px;border-radius:6px;margin:0}
+#labels{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+#labels b{position:absolute;left:0;top:0;white-space:nowrap;font-size:13px;line-height:1;padding:5px 8px;border-radius:4px;background:var(--paper);color:var(--ink);will-change:transform}
+nav{position:fixed;left:0;right:0;bottom:calc(10px + env(safe-area-inset-bottom));display:grid;gap:8px;justify-items:center;padding:0 12px;pointer-events:none}
+@media(max-width:430px){nav div button{padding:0 9px}}
+nav div{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;pointer-events:auto;max-width:100%}
+[hidden]{display:none!important}
+button{font:inherit;font-weight:700;font-size:14px;min-height:44px;padding:0 13px;border:0;border-radius:8px;background:var(--paper);color:var(--ink);cursor:pointer;white-space:nowrap}
+button:focus-visible{outline:3px solid #0a6fa8;outline-offset:2px}
+button[aria-pressed=true]{background:var(--ink);color:#fff}
+#tour{background:var(--accent);color:#1d1206}#tour[aria-pressed=true]{background:var(--ink);color:#fff}
+aside{position:fixed;right:max(12px,env(safe-area-inset-right));top:calc(14px + env(safe-area-inset-top));display:grid;gap:6px}
+nav .go{flex-wrap:nowrap;overflow-x:auto;justify-content:safe center;scrollbar-width:none;width:100%}nav .go button{flex:none}
+small{font-size:13px;line-height:1.35;text-align:center;background:#fffaf0d9;padding:2px 8px;border-radius:4px;pointer-events:auto}
+small a{color:inherit}
+#stick{position:fixed;left:24px;bottom:calc(150px + env(safe-area-inset-bottom));width:116px;height:116px;border-radius:50%;background:#fffaf080;border:2px solid #fffaf0;touch-action:none;display:none}
+#stick i{position:absolute;left:33px;top:33px;width:46px;height:46px;border-radius:50%;background:var(--accent)}
+.walk #stick{display:block}
+#say{position:fixed;left:50%;top:calc(74px + env(safe-area-inset-top));transform:translateX(-50%);background:var(--paper);padding:7px 14px;border-radius:6px;font-weight:700;text-align:center;width:max-content;max-width:88vw}
+#say:empty{display:none}
+@media(max-width:600px){#say{left:16px;transform:none;max-width:calc(100vw - 100px);text-align:left}}
+#load{position:fixed;inset:0;display:grid;place-items:center;background:#bfe0e6;font-weight:700;pointer-events:none}
+</style></head>
+<body>
+<canvas id="c" aria-label="__TITLE__"></canvas>
+<div id="labels"></div>
+<header><h1>__TITLE__</h1><p id="hint">1本指で回す・2本指で拡大と移動</p></header>
+<div id="say" role="status"></div>
+<div id="stick" aria-label="歩くスティック"><i></i></div>
+<aside><button id="under" aria-pressed="false">地下</button><button id="night" aria-pressed="false">夜</button><button id="names" aria-pressed="true">名前</button></aside>
+<nav>
+<div><button id="orbit" aria-pressed="true">全景</button><button id="tour" aria-pressed="false">めぐる</button><button id="walk" aria-pressed="false">歩く</button></div>
+<div class="go" id="views"></div>
+<small>__CREDIT__</small>
+</nav>
+<div id="load">組み立てています</div>
+<script src="https://cdn.jsdelivr.net/npm/three@0.159.0/build/three.min.js" onerror="document.getElementById('load').textContent='3Dの部品を読み込めませんでした。通信環境を確かめて、もう一度開いてください'"></script>
+<script>
+/*APP*/
+</script>
+</body></html>
