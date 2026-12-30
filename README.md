@@ -50,3 +50,7 @@ python3 scripts/build.py town
 - OpenStreetMapの地図を使ったら、画面に「© OpenStreetMap contributors」と出典を入れてください。
 - 建物の高さや店内は、写真で確かめられない限り推定になります。設計や避難の用途には使えません。
 - 実在の店名やロゴの扱いは、公開する人が確かめてください。
+
+## ライセンス
+
+[MIT License](LICENSE)
